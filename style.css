@@ -5,7 +5,7 @@
 
 :root {
     
-    /* basfärger */
+    /* base colors */
     --black: #222;
     --white: #fff;
     --white-70: rgba(255, 255, 255, .7);
@@ -15,7 +15,7 @@
     --red: #d50000;
     --pink: #ffecec;
 
-    /* pokémontyp-färger */
+    /* pokémon type colors */
     --normal: #ebeade;
     --water: #afe4fe;
     --ice: #b9f9ff;
@@ -32,14 +32,14 @@
     --ground: #d6b8a5;
     --rock: #cecece;
 
-    /* stats-färger */
+    /* stat colors */
     --hp: #4f884f;
     --attack: #d65454;
     --defense: #358ffc;
     --speed: #fdda79;
     --xp: #555555;
 
-    /* mått */
+    /* measurements */
     --gap: 1.6rem;
     --padding: 2.4rem;
 
