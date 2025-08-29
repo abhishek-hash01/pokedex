@@ -10,8 +10,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header> 
-        <h1>Pokédex</h1>
+    <header>
+        <div class="header-top">
+            <h1>Pokédex</h1>
+            <button id="theme-toggle" aria-label="Toggle dark/light mode">
+                <span class="theme-icon">🌓</span>
+            </button>
+        </div>
         <form id="fetchForm">
             <label id="label-pokemon">
                 <input type="checkbox" id="checkbox-pokemon"> <span>Pokémon</span>
@@ -31,5 +36,6 @@
     </footer>
     <img src="img/pokeball-bg.jpg" id="bg-img" />
     <script src="script.js"></script>
+    <script src="theme.js"></script>
 </body>
 </html>

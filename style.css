@@ -96,6 +96,34 @@ a {
     }
 }
 
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    padding: 0 2rem;
+}
+
+#theme-toggle {
+    background: none;
+    border: none;
+    font-size: 2.4rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    width: 4rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
 header {
     position: sticky;
     top: 0;
@@ -172,7 +200,7 @@ header {
             animation-iteration-count: 3;
             text-transform: uppercase;
             font-weight: bold;
-            color: var(--light-grey);
+            color: var(--black);
             
             @media (hover: hover) {
                 &:hover { transform: scale(.95); }
@@ -360,4 +388,92 @@ footer {
         color: var(--black);
         padding-left: 20vw;
     }
+}
+
+
+/* Dark theme styles */
+[data-theme="dark"] {
+  /* base colors */
+  --black: #1a1a1a;
+  --white: #f0f0f0;
+  --white-70: rgba(240, 240, 240, 0.7);
+  --white-50: rgba(240, 240, 240, 0.5);
+  --light-grey: #4a4a4a;
+  --dark-grey: #a0a0a0;
+  --red: #ff6b6b;
+  --pink: #4a2a2a;
+
+  /* pokémon type colors - slightly desaturated for dark theme */
+  --normal: #d1cbb8;
+  --water: #7ab5e0;
+  --ice: #7ad1d8;
+  --fire: #e0a56b;
+  --grass: #8cc56e;
+  --bug: #7cc480;
+  --electric: #e6d9a5;
+  --ghost: #9a99cc;
+  --psychic: #b7b5cc;
+  --poison: #b28fcc;
+  --fairy: #d9a5c9;
+  --dragon: #b8c7e0;
+  --fighting: #c46b5e;
+  --ground: #c0a48f;
+  --rock: #b0b0b0;
+
+  /* stat colors - adjusted for better visibility */
+  --hp: #5d9c5d;
+  --attack: #e05f5f;
+  --defense: #4d9cff;
+  --speed: #f0d175;
+  --xp: #777777;
+}
+
+[data-theme="dark"] body {
+  background-color: #121212;
+  color: var(--white);
+}
+
+[data-theme="dark"] .card {
+  background-color: var(--black);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  color: var(--white);
+}
+
+[data-theme="dark"] .stats {
+  color: var(--black);
+}
+
+[data-theme="dark"] .stats p {
+  color: var(--black);
+}
+
+[data-theme="dark"] input[type="text"] {
+  background-color: #2a2a2a;
+  color: var(--white);
+  border-color: #3a3a3a;
+}
+
+[data-theme="dark"] input[type="text"]::placeholder {
+  color: var(--dark-grey);
+}
+
+[data-theme="dark"] button:not(#theme-toggle) {
+  background-color: #2a2a2a;
+  color: var(--white);
+}
+
+[data-theme="dark"] form button#fetchButton {
+    background: var(--white) !important;
+    background: radial-gradient(circle, var(--white) 50%, var(--dark-grey) 100%) !important;
+    color: var(--black) !important;
+    border-color: var(--black) !important;
+  }
+  
+  [data-theme="dark"] form button#fetchButton:hover {
+    transform: scale(0.95);
+    opacity: 0.9;
+  }
+
+[data-theme="dark"] button:not(#theme-toggle):hover {
+  background-color: #3a3a3a;
 }
